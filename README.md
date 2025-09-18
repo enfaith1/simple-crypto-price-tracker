@@ -2,7 +2,7 @@
 
 A clean, responsive, single-page web application that fetches and displays real-time price data for the top 100 cryptocurrencies. The project is built with plain HTML, CSS (using Tailwind CSS), and vanilla JavaScript, leveraging the free **CoinGecko API** for data.
 
-**Live Demo Link**: You can view the live project hosted on GitHub Pages here:d
+**Live Demo Link**: You can view the live project hosted on GitHub Pages here: [https://enfaith1.github.io/simple-crypto-price-tracker/]
 
 ---
 
@@ -31,5 +31,6 @@ A clean, responsive, single-page web application that fetches and displays real-
 This project relies on the fantastic and free public API provided by **CoinGecko**. A huge thank you to them for making this data accessible to developers.
 
 [Visit CoinGecko API Documentation](https://www.coingecko.com/en/api)
+
 
 ---
