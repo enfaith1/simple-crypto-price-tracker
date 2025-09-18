@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enfaith's Simple Crypto Price Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900">Enfaith's Simple Crypto Price Tracker</h1>
+            <p class="text-gray-600 mt-2">Top 100 Cryptocurrencies by Market Cap</p>
+        </header>
+
+        <!-- Search Bar -->
+        <div class="mb-4">
+            <input type="text" id="search-input" placeholder="Search for a cryptocurrency..." class="search-input">
+        </div>
+
+        <!-- List Header with integrated sorting controls -->
+        <div class="list-header">
+            <div class="w-1/3 md:w-1/4 sortable-header" data-sort="name">
+                <span>Coin</span>
+                <span class="sort-arrow"></span>
+            </div>
+            <div class="w-1/3 md:w-1/4 text-right sortable-header" data-sort="current_price">
+                <span>Price</span>
+                <span class="sort-arrow"></span>
+            </div>
+            <div class="w-1/3 md:w-1/4 text-right sortable-header" data-sort="price_change_percentage_24h">
+                <span>24h Change</span>
+                <span class="sort-arrow"></span>
+            </div>
+            <div class="hidden md:flex md:w-1/4 text-right sortable-header" data-sort="market_cap">
+                <span>Market Cap</span>
+                <span class="sort-arrow"></span>
+            </div>
+        </div>
+
+        <!-- The main container where our crypto list will be displayed -->
+        <main id="crypto-list" class="bg-white rounded-lg shadow-md">
+            <!-- Loading State -->
+            <div id="loading-state" class="p-8 text-center text-gray-500">
+                <p>Loading data...</p>
+            </div>
+            <!-- Crypto data rows will be inserted here by JavaScript -->
+        </main>
+
+        <footer class="text-center mt-12 text-gray-500">
+            <p>Data powered by <a href="https://www.coingecko.com/en/api" target="_blank" class="text-blue-500 hover:underline">CoinGecko</a>.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
